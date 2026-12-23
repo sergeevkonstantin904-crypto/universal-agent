@@ -43,7 +43,8 @@
 
 Домены не входят в ядро: агент обращается к ним только через четыре функции.
 
-![Архитектура universal-agent](architecture.png)
+![Архитектура universal-agent](get_preview_url.png)
+
 
 *Ядро (PPO + GAE, Beta + Categorical, asyncio, graceful shutdown) связано с доменом
 только через интерфейсы `state_encoder_fn`, `transition_fn`, `reward_fn`, `risk_fn`.
