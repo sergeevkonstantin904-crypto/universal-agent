@@ -126,4 +126,4 @@ agent = UniversalAgent(transition_fn=my_transition,
 ## Лицензия
 
 MIT — см. [LICENSE](LICENSE).
-EADME (1).md…]()
+
