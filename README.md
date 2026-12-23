@@ -65,7 +65,7 @@ python universal_agent.py
 
 ```bash
 pip install pytest
-python -m pytest tests/ -q
+python -m pytest test_smoke.py -q
 ```
 
 ## Контракты интерфейсов
